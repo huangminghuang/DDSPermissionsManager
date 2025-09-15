@@ -19,21 +19,22 @@
 		"@smui/common": "^7.0.0-beta.15",
 		"@smui/list": "^7.0.0-beta.15",
 		"@smui/segmented-button": "^7.0.0-beta.15",
-		"@sveltejs/adapter-auto": "next",
-		"@sveltejs/adapter-static": "^3.0.1",
-		"@sveltejs/kit": "^2.20.6",
+		"@sveltejs/adapter-auto": "^3.2.2",
+		"@sveltejs/adapter-static": "^3.0.2",
+		"@sveltejs/kit": "^2.5.18",
+		"@sveltejs/vite-plugin-svelte": "^3.0.2",
 		"concurrently": "^7.6.0",
 		"cross-env": "^7.0.3",
 		"cypress": "^13.1.0",
 		"date-picker-svelte": "^2.8.0",
 		"eslint": "^8.16.0",
 		"eslint-config-prettier": "^8.3.0",
-		"eslint-plugin-svelte3": "^4.0.0",
-		"prettier": "^2.6.2",
-		"prettier-plugin-svelte": "^2.7.0",
+		"eslint-plugin-svelte": "^2.39.0",
+		"prettier": "^3.3.2",
+		"prettier-plugin-svelte": "^3.2.5",
 		"smui-theme": "^7.0.0-beta.15",
-		"svelte": "^4.2.19",
-		"vite": "^4.5.14"
+		"svelte": "^4.2.18",
+		"vite": "^5.3.3"
 	},
 	"type": "module",
 	"dependencies": {
@@ -41,7 +42,7 @@
 		"axios": "^1.8.2",
 		"cookie": "^0.7.0",
 		"moment": "^2.29.4",
-		"svelte-inview": "^3.0.1",
+		"svelte-inview": "^4.0.3",
 		"svelte-select": "^5.7.0"
 	}
 }

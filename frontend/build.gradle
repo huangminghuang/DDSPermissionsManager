@@ -29,5 +29,5 @@ task build {
 }
 
 npm_run_build {
-    args = ['--production']
+    args = ['--omit=dev']
 }

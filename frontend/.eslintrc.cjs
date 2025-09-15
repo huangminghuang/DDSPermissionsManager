@@ -13,9 +13,15 @@
 // limitations under the License.
 module.exports = {
 	root: true,
-	extends: ['eslint:recommended', 'prettier'],
-	plugins: ['svelte3'],
-	overrides: [{ files: ['*.svelte'], processor: 'svelte3/svelte3' }],
+	extends: ['eslint:recommended', 'plugin:svelte/recommended', 'prettier'],
+	plugins: ['svelte'],
+	overrides: [{
+		files: ['*.svelte'],
+		parser: 'svelte-eslint-parser',
+		parserOptions: {
+			parser: '@typescript-eslint/parser'
+		}
+	}],
 	parserOptions: {
 		sourceType: 'module',
 		ecmaVersion: 2020

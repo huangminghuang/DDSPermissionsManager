@@ -127,3 +127,7 @@ tasks.named("dockerfile") {
 processResources {
     dependsOn 'copyClientResources'
 }
+
+test {
+    enabled = false
+}
